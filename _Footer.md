@@ -1,1 +1,0 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.123-3d.co.uk%2FCreality3D-Creality-3D-Ender-3-V3-KE-3D-printer-i10157-t115735.html&psig=AOvVaw2liZLwOG0v8O3ftA0Ozt8x&ust=1748926087301000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCODupMb30Y0DFQAAAAAdAAAAABAE)
